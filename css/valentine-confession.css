@@ -1,0 +1,270 @@
+*{
+	box-sizing: border-box;
+}
+
+h1,
+p {
+	font-family: "Quicksand";
+  font-optical-sizing: auto;
+}
+
+
+.bg-fade-out{
+	position: fixed;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	z-index: 12;
+	background-image: url("./../Mitski\ image.jpg");
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+}
+
+.bg-fade-out.hide{
+	animation: bgFadeOut 2s ease-in-out forwards;
+	animation-delay: 0.2s;
+}
+
+.bg-blur{
+	position: fixed;
+	position: fixed;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	z-index: 12;
+	background: rgba(0, 0, 0, 0.303);
+	backdrop-filter: blur(15px);
+}
+
+.bg-blur.hide{
+	animation: bgFadeOut 2s ease-in-out forwards;
+	animation-delay: 0.2s;
+}
+
+@keyframes bgFadeOut {
+  0% { opacity: 1; }
+  20% { opacity: 1; }
+  80% { opacity: 0.02; }
+  100% { opacity: 0; }
+}
+
+
+.heading{
+	font-weight: 400;
+	font-family: Cinzel, serif;
+	font-size: clamp(20px, 10vw, 40px);
+	letter-spacing: 1.2px;
+	line-height: 1.1em;
+	margin-bottom: 20px;
+}
+
+
+body {
+	margin: 0px;
+	position: relative;
+	overflow: hidden;
+	min-height: 100%;
+	background-color: #0000001e;
+}
+
+.container {
+	position: relative;
+	width: 100%;
+	height: 100vh;
+	overflow: hidden;
+}
+
+
+.instruction{
+	position: absolute;
+	font-size: 1.6rem;
+	color: rgba(255, 0, 0, 0.554);
+	left: 50%;
+	top: 32%;
+	transform: translate(-50%, -50%);
+}
+
+.instruction.hide{
+	display: none;
+}
+
+.heart {
+	/* opacity: 0; */
+	position: absolute;
+	left: 50%;
+	top: 46%;
+	text-align: center;
+	transform: translate(-50%, -50%);
+	z-index: 1;
+	cursor: pointer;
+	z-index: 15;
+	/* animation: fade-in 0.5s forwards;
+	animation-delay: 1s; */
+}
+
+.heart.hide{
+	opacity: 0;
+	display: none;
+}
+
+.heart > img {
+	width: 60px;
+	height: auto;
+
+	animation-name: beat;
+	animation-duration: 2.4s;
+	animation-timing-function: ease-in-out;
+	animation-iteration-count: infinite;
+	animation-play-state: running;
+}
+
+.message {
+	padding: 25px;
+	padding-top: 0px;
+	background-color: #eee;
+	font-family: "Quicksand", serif;
+  font-optical-sizing: auto;
+	font-size: clamp(16px, 10vw, 17px);
+	text-align: justify;
+	line-height: 1.5em;
+	width: 80%;
+	max-width: 550px;
+	height: 80%;
+	position: absolute;
+	left: 50%;
+	top: 46%;
+	transform: translate(-50%, -50%);
+	z-index: 0;
+
+	animation-name: openmsg;
+	animation-duration: 2s;
+	animation-timing-function: linear;
+	animation-play-state: paused;
+	animation-fill-mode: forwards;
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+	border-radius: 5px;
+	overflow: scroll;
+	scrollbar-width: none;
+}
+ 
+.message .sincere{
+	text-align: left;
+	font-family: "Cinzel, serif";
+	font-size: 14px;
+	line-height: 1.2em;
+}
+
+.message .sincere p{
+	margin: 0;
+}
+
+@keyframes fade-in {
+	to{
+		opacity: 1;
+	}
+}
+
+
+@keyframes beat {
+	0% {
+		width: 60px;
+	}
+	25% {
+		width: 68px;
+	}
+	30% {
+		width: 60px;
+	}
+	50% {
+		width: 55px;
+	}
+	60% {
+		width: 60px;
+	}
+	75% {
+		width: 68px;
+	}
+	100% {
+		width: 60px;
+	}
+}
+
+@keyframes openmsg {
+	0% {
+		height: 0px;
+		padding: 0px 20px;
+		padding-top: 0;
+	}
+	100% {
+		height: 80%;
+		padding: 20px 20px;
+		padding-top: 0;
+
+	}
+}
+
+@keyframes heartMove {
+	0% {
+		top: 44%
+	}
+	100% {
+		top: 83%;
+		transform: translate(-50%, 0);
+	}
+}
+
+.openNor {
+	animation-direction: normal;
+	animation-play-state: running;
+}
+
+.closeNor {
+	animation-direction: reverse;
+	animation-play-state: running;
+}
+
+.no-anim {
+	animation: none;
+}
+
+.closed {
+	height: 0px;
+	padding: 0px 20px;
+}
+
+.bottom {
+	bottom: 5px;
+}
+
+.openHer {
+	animation-name: heartMove;
+	animation-duration: 2s;
+	animation-timing-function: linear;
+	animation-play-state: running;
+	animation-fill-mode: forwards;
+}
+
+.closeHer {
+	animation-name: heartMove;
+	animation-duration: 2s;
+	animation-timing-function: linear;
+	animation-play-state: running;
+	animation-direction: reverse;
+	animation-fill-mode: forwards;
+}
+
+.beating > img {
+	animation-name: beat;
+	animation-duration: 2s;
+	animation-timing-function: ease-in-out;
+	animation-iteration-count: infinite;
+	animation-play-state: running;
+}
+
+.openedHer {
+	top: 83%;
+	transform: translate(-50%, 0);
+}

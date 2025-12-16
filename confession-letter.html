@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=DM+Serif+Display:ital@0;1&family=Dancing+Script:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/valentine-confession.css">
+        <link rel="stylesheet" href="css/floating-heart.css">
+        <link rel="stylesheet" href="css/music-player.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <title>Letter For You</title>
+    </head>
+    <body>
+        <!-- Music Player -->
+        <div class="music-player">
+            <audio src="Mitski_-_My_Love_Mine_All_Mine.mp3" loop></audio>
+            <img class="music-player__img" src="mine-love-mine-all-mine-cover-phto.jpg" alt="mine-love-photo">
+
+            <i class="music-player__heart-icon  fa-regular fa-heart"></i>
+
+            <p class="music-player__title">My Love Mine All Mine</p>
+            <p class="music-player__artist">Mitski</p>
+
+            <div class="music-player__progress-bar">
+                <div class="progress-bar__line">
+                    <div class="progress-bar__line--dot"></div>
+                </div>
+
+                <div class="progress-bar__time">
+                    <p>0:00</p>
+                    <p>3:20</p>
+                </div>
+            </div>
+    
+            <div class="music-player-controls">
+                <i class="fa-solid fa-backward"></i>
+                <i id="play" class="fa-solid fa-play play"></i>
+                <i class="fa-solid fa-forward"></i>
+            </div>
+        </div>
+
+
+        <div class="bg-fade-out"></div>
+        <div class="bg-blur"></div>
+        
+        <div class="container">
+            <div class="floatin-heart hide">
+                    <div class="floatin-heart__heart x1"></div>
+                    <div class="floatin-heart__heart x2"></div>
+                    <div class="floatin-heart__heart x3"></div>
+                    <div class="floatin-heart__heart x4"></div>
+                    <div class="floatin-heart__heart x5"> </div>
+                    <div class="floatin-heart__heart x6"> </div>
+                    <div class="floatin-heart__heart x7"> </div>
+                    <div class="floatin-heart__heart x8"> </div>
+                    <div class="floatin-heart__heart x9"> </div>
+                    <div class="floatin-heart__heart x10"> </div>
+                    <div class="floatin-heart__heart x11"> </div>
+                    <div class="floatin-heart__heart x12"> </div>
+                    <div class="floatin-heart__heart x13"> </div>
+                    <div class="floatin-heart__heart x14"> </div>
+                    <div class="floatin-heart__heart x15"> </div>
+            </div>
+
+            <p class="instruction hide">Click the heart!</p>
+            <label>
+            <div class="heart hide">
+                <img src="heart.png"></img>
+            </div>
+            <input id="messageState" type="checkbox" style="display:none"/>
+            </label>
+            <div class="message">
+                <p class="heading">To: Miguel,</p>
+                <p> 
+                    <span>
+                        &emsp;  Hi Migs—Miggy, or Miguel? I’m not really sure what to call you, so I’ll just go with Migs :3
+                        <br> <br>
+                        Sorry for confessing online. I don’t really have the courage to say this to you in person, and I didn’t want to cause any drama or issues between us. I felt like this was the best way.
+                        <br> <br>
+                        I’ve had these feelings since last year, around December, when we were in 11th grade. To be honest, I don’t even know if you ever noticed, but I just wanted to let you know that I find you really attractive and cool. There’s something about you that’s so magnetic, and I can’t help but admire it. The way you carry yourself and your charisma really stand out to me.
+                        <br> <br>
+                        The thing is, I’ve always been too shy to say anything directly. Every time I see you, I get so nervous that I can’t even bring myself to look at you properly. I get butterflies just being near you. I tried to ignore it, thinking it might just be infatuation, but the feeling never went away.
+                        <br> <br>
+                        I know this might sound strange, especially since I know you’re straight, and I don’t know if there’s someone else on your mind right now. I’ve always been hesitant to open up, worried about how you might react. I guess it feels a little weird when a guy admits his feelings to another guy—surprise, I’m a guy too. But I wanted to share this with you because I’ve been carrying these feelings for a long time, and I felt it was better to express them, even if it’s unexpected.
+                        <br> <br>
+                        Don’t get me wrong—I didn’t like you just because of how you look. I like you because of how you carry yourself, how you act, and how you interact with others. Sometimes I find you really silly and cute, especially when you zone out—it always makes me smile. I couldn’t help but notice you during the a cappella and sports fest last school year, and even during this year’s modern dance. Sadly, I didn’t get to see you play in this year’s sports fest, but you really stood out during your cheer dance performance—it was cool seeing you wave the flag, honestly kind of cute.
+                        <br> <br>
+                        Before writing this message, I made sure my feelings were real. Maybe that’s why it took me a year to finally confess. I hope you don’t feel pressured by this—I’m not asking for anything in return. I just wanted you to know that someone genuinely thinks you’re amazing.
+                        <br> <br>
+                        I’ve admired you from afar for a long time, and it’s kind of crazy to think I’ve liked you for over a year now. I know this might sound intense, but I just wanted to be honest. Sorry if this caused any confusion or mixed emotions. Please do me a favor and keep this message between us, okay?
+                        <br> <br>
+                        Thank you for taking the time to read this, Migs. I truly think you’re an awesome person, and no matter what, I’m grateful to have had the chance to know you.
+                    </span>      
+                </p>
+                <br>
+                <div class="sincere">
+                    <p style="font-weight: bold;"> With Love,</p>
+                    <p>Your Admirer</p>
+                 </div>
+            </div>
+        </div>
+        
+        <script src="js/jquery.js"></script>
+        <script src="js/jquery2.1.js"></script>
+        <script defer src="js/valentine-confession.js"></script>
+        <script src="js/music-player.js"></script>
+    </body>
+</html>
+
